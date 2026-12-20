@@ -2,6 +2,8 @@
 
 **Middle DevOps Engineer · Астана**
 
+**Русский** · [English](README.en.md) · [Қазақша](README.kk.md)
+
 Оформление по РВП. Есть жилье в Астане. Предпочитаю офис, рассматриваю гибрид и удаленную работу.
 
 [Telegram @outrine](https://t.me/outrine) · [GitHub](https://github.com/outrine) · <seksembaevtim@gmail.com>  
